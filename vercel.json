@@ -1,0 +1,12 @@
+{
+ "framework":null,
+ "buildCommand":"npm run build",
+ "outputDirectory":"public",
+ "rewrites":[
+  {"source":"/","destination":"/api/site?route=/"},
+  {"source":"/day/:day","destination":"/api/site?route=/day/:day"},
+  {"source":"/prayers/:day","destination":"/api/site?route=/prayers/:day"},
+  {"source":"/api/reflections","destination":"/api/site?route=/api/reflections"},
+  {"source":"/admin/prayers","destination":"/api/site?route=/admin/prayers"}
+ ]
+}
